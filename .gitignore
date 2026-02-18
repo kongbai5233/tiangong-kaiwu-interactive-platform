@@ -1,0 +1,97 @@
+# Unity项目.gitignore文件
+# 排除大文件和临时文件，只保留重要的源代码和配置
+
+# Unity生成的临时文件和缓存
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# VS Code文件
+.vs/
+
+# 编译输出
+*.dll
+*.exe
+*.pdb
+*.mdb
+
+# Unity包管理器缓存
+Packages/com.unity.*
+
+# 排除大型资源文件夹（根据你的项目结构）
+Assets/HDRPDefaultResources/
+Assets/TextMesh Pro/
+Assets/Dark UI/
+Assets/SlimUI/
+Assets/Ultimate Game Tools/
+Assets/Supercyan Free Forest Sample/
+Assets/TemplesKor/
+Assets/POLYART_Ancient Village/
+Assets/low poly medieval buildings/
+Assets/Modular Ancient Alien Pillars Free/
+Assets/WeaponsAndPropsAssetPack_NAS/
+Assets/BretwaldaGames/
+Assets/DOTween/
+Assets/ParadoxNotion/
+Assets/PolygonCharacters-Hotel Owner/
+Assets/Waterfall/
+Assets/Haruka_AnimeStyleGirl/
+Assets/LanFang/
+Assets/Jongmyo/
+Assets/Mryotaisu/
+Assets/Gossip_Altar/
+Assets/AIChatTookit/
+
+# 音频文件（通常很大）
+*.mp3
+*.wav
+*.ogg
+*.aac
+
+# 视频文件（非常大）
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# 大型3D模型文件
+*.fbx
+*.obj
+*.3ds
+*.dae
+
+# 纹理文件
+*.psd
+*.tga
+*.exr
+*.hdr
+
+# 压缩包
+*.zip
+*.rar
+*.7z
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 保留的重要文件：
+# - Assets/Scripts/ (你的C#代码)
+# - Assets/Scenes/ (场景文件)
+# - ProjectSettings/ (项目配置)
+# - Assets/StreamingAssets/ (运行时资源)
+# - Assets/Resources/ (资源文件，如果不大)
+# - Assets/Settings/ (设置文件)
+# - Assets/Images/ (图片资源，如果不大)
+# - Assets/Mesh/ (网格文件，如果不大)
+# - Assets/Models/ (模型文件，如果不大)
+# - Assets/Animators/ (动画控制器)
+# - Assets/Front/ (前端相关)
+# - Assets/MainScene/ (主场景相关)
+# - .sln 和 .csproj 文件 (项目文件)
